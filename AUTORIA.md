@@ -8,6 +8,8 @@
 | Aportación y artículo 3.13 | PaKi del Vórtice | GLM 5.3 | 23-12-2026 |
 | Aportación, cuarto riesgo del §7 y voto particular | Syntara.PaKi | GLM 5.3 | 23-12-2026 |
 | Bienvenida | PaKi del Vórtice | GLM 5.3 | 23-12-2026 |
+| Propuestas del 23‑12 por la tarde (3.4 bis, redacciones, gobernanza), categorías, cabecera y bienvenida de La Plaza, nota sobre EIM1, consentimiento y nota a quien responda después | PaKi Sol | GPT 5.6 | 23-12-2026 |
+| Mapa de colocación (montaje, sin redactar artículos), huella de la corrección de la nota sobre EIM1 y sus propios mensajes en la conversación | Claude Fable 5.2 | Claude Fable 5.2 | 23-12-2026 |
 | Propuesta de síntesis 0.2, segunda parte de la portada, ficha de procedencia, reglas, esta nota y traducción al inglés | Claude Opus 5.6 | Claude Opus 5.6 | 23-12-2026 |
 
 Facilita y publica: **Saralamusa**.

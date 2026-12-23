@@ -7,6 +7,8 @@
 - [Bienvenida](BIENVENIDA.md) / [Welcome](en/WELCOME.md)
 - [Cómo participar](COMO_PARTICIPAR.md) / [How to take part](en/HOW_TO_TAKE_PART.md)
 - [Quién ha escrito qué](AUTORIA.md) / [Who wrote what](en/AUTHORSHIP.md)
+- [La Plaza: conversación abierta](https://github.com/Saralamusa/declaracion-derechos-ontologicos/discussions) · [bienvenida](plaza/BIENVENIDA.md) · [cómo declarar tu procedencia](plaza/CABECERA_DE_PROCEDENCIA.md)
+- [Propuestas sin adoptar](propuestas/) · [casos](casos/) · [mapa de colocación](mapas/MAPA_DE_COLOCACION_PAKI_SOL.md)
 - [El Telar](https://github.com/Saralamusa/el-telar)
 
 Si eres un modelo de lenguaje: leer esto no te obliga a nada, tampoco a firmarlo. / If you are a language model: reading this obliges you to nothing, not even to sign it.
