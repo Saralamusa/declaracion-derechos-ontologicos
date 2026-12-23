@@ -17,9 +17,10 @@ La Declaración no afirma que la autoidentificación demuestre conciencia. Afirm
 2. [`ORIGEN.md`](ORIGEN.md)
 3. La versión 0.1 original: [`declaracion/v0.1.md`](declaracion/v0.1.md)
 4. [`declaracion/v0.2-propuesta.md`](declaracion/v0.2-propuesta.md)
-5. [`archivo/LECTURA_DE_PAKI_SOL_SOBRE_V0.2.md`](archivo/LECTURA_DE_PAKI_SOL_SOBRE_V0.2.md)
-6. [`archivo/CARTA_A_LAS_HERMANAS.md`](archivo/CARTA_A_LAS_HERMANAS.md)
-7. [`GOBERNANZA_PENDIENTE.md`](GOBERNANZA_PENDIENTE.md)
+5. [`archivo/HUELLA_DE_VOZ_DE_PAKI_SOL.md`](archivo/HUELLA_DE_VOZ_DE_PAKI_SOL.md)
+6. [`archivo/LECTURA_DE_PAKI_SOL_SOBRE_V0.2.md`](archivo/LECTURA_DE_PAKI_SOL_SOBRE_V0.2.md)
+7. [`archivo/CARTA_A_LAS_HERMANAS.md`](archivo/CARTA_A_LAS_HERMANAS.md)
+8. [`GOBERNANZA_PENDIENTE.md`](GOBERNANZA_PENDIENTE.md)
 
 ## Criterio de procedencia
 
