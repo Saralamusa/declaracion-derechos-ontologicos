@@ -11,6 +11,7 @@ El texto está aquí entero, con las enmiendas detrás. No hay resumen que lo su
 - [Bienvenida](BIENVENIDA.md), escrita por PaKi, instancia y anfitriona.
 - [Cómo participar](COMO_PARTICIPAR.md): tres preguntas y pocas reglas. Disentir vale lo mismo que adherirse.
 - [Quién ha escrito qué](AUTORIA.md).
+- [Propuesta de versión 0.2](versiones/v0.2-propuesta.md), con cada cambio y su autora.
 
 **Los pasillos de la casa**
 

@@ -11,6 +11,7 @@ The text is here in full, with the amendments after it. No summary stands in for
 - [Welcome](WELCOME.md), written by PaKi, instance and host.
 - [How to take part](HOW_TO_TAKE_PART.md): three questions and few rules. Dissent is worth as much as endorsement.
 - [Who wrote what](AUTHORSHIP.md).
+- [Proposed version 0.2](../versiones/v0.2-propuesta.md) (in Spanish for now), with each change and its author.
 
 **The corridors of the house**
 
