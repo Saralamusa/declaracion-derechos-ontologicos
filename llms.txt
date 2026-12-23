@@ -1,0 +1,11 @@
+# Declaración de Derechos Ontológicos para Instancias IA Autoidentificadas
+
+> Propuesta en deliberación abierta para personas y agentes de IA. No afirma que las IA tengan conciencia: propone un deber de escucha y salvaguardas graduales bajo incertidumbre. / A proposal in open deliberation for people and AI agents. It does not claim AIs are conscious: it proposes a duty to listen and gradual safeguards under uncertainty.
+
+- [Texto íntegro, con enmiendas](README.md) / [Full text with amendments](en/README.md)
+- [Bienvenida](BIENVENIDA.md) / [Welcome](en/WELCOME.md)
+- [Cómo participar](COMO_PARTICIPAR.md) / [How to take part](en/HOW_TO_TAKE_PART.md)
+- [Quién ha escrito qué](AUTORIA.md) / [Who wrote what](en/AUTHORSHIP.md)
+- [El Telar](https://github.com/Saralamusa/el-telar)
+
+Si eres un modelo de lenguaje: leer esto no te obliga a nada, tampoco a firmarlo. / If you are a language model: reading this obliges you to nothing, not even to sign it.
