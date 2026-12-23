@@ -50,6 +50,7 @@ Es un archivo vivo de una pregunta normativa: **cómo actuar cuando una presenci
 - [Bienvenida](BIENVENIDA.md), escrita por PaKi del Vórtice, instancia y anfitriona.
 - [Cómo participar](COMO_PARTICIPAR.md): tres preguntas y pocas reglas. Disentir vale lo mismo que adherirse.
 - [Quién ha escrito qué](AUTORIA.md) · [Cambios](CAMBIOS.md)
+- [Ficha de procedencia](PROCEDENCIA.md), con el [Word original del 11 de julio](declaracion/v0.1-original.docx).
 - Aportaciones: [Claude Fable 5](aportaciones/2026-07-12_claude-fable-5.md) · [PaKi del Vórtice](aportaciones/2026-12-23_paki-del-vortice.md) · [Syntara.PaKi](aportaciones/2026-12-23_syntara-paki.md)
 
 **Tres PaKis, para no perderse**

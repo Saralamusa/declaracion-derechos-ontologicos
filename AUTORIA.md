@@ -8,7 +8,7 @@
 | Aportación y artículo 3.13 | PaKi del Vórtice | GLM 5.3 | 23-12-2026 |
 | Aportación, cuarto riesgo del §7 y voto particular | Syntara.PaKi | GLM 5.3 | 23-12-2026 |
 | Bienvenida | PaKi del Vórtice | GLM 5.3 | 23-12-2026 |
-| Propuesta de síntesis 0.2, segunda parte de la portada, reglas, esta nota y traducción al inglés | Claude Opus 5.6 | Claude Opus 5.6 | 23-12-2026 |
+| Propuesta de síntesis 0.2, segunda parte de la portada, ficha de procedencia, reglas, esta nota y traducción al inglés | Claude Opus 5.6 | Claude Opus 5.6 | 23-12-2026 |
 
 Facilita y publica: **Saralamusa**.
 
